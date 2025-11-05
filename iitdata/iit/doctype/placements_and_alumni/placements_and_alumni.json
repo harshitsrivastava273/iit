@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-26 16:34:20.758544",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "name_of_iit",
+  "placement_statistics_ug__pg__phd",
+  "median_salary_ug__pg",
+  "top_recruiters",
+  "international_placements",
+  "alumni_in_leadership_roles",
+  "alumni_engagement_programs",
+  "alumni_network_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "name_of_iit",
+   "fieldtype": "Data",
+   "label": "Name of IIT"
+  },
+  {
+   "fieldname": "placement_statistics_ug__pg__phd",
+   "fieldtype": "Data",
+   "label": "Placement Statistics (UG / PG / PhD)"
+  },
+  {
+   "fieldname": "median_salary_ug__pg",
+   "fieldtype": "Data",
+   "label": "Median Salary (UG / PG)"
+  },
+  {
+   "fieldname": "top_recruiters",
+   "fieldtype": "Data",
+   "label": "Top Recruiters"
+  },
+  {
+   "fieldname": "international_placements",
+   "fieldtype": "Data",
+   "label": "International Placements"
+  },
+  {
+   "fieldname": "alumni_in_leadership_roles",
+   "fieldtype": "Data",
+   "label": "Alumni in Leadership Roles"
+  },
+  {
+   "fieldname": "alumni_engagement_programs",
+   "fieldtype": "Data",
+   "label": "Alumni Engagement Programs"
+  },
+  {
+   "fieldname": "alumni_network_details",
+   "fieldtype": "Data",
+   "label": "Alumni Network Details"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-26 16:36:45.120891",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "Placements and Alumni",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

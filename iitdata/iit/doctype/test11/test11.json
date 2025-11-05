@@ -1,0 +1,40 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-31 11:38:54.029784",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "1",
+  "2"
+ ],
+ "fields": [
+  {
+   "fieldname": "1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "1"
+  },
+  {
+   "fieldname": "2",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "2"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-31 11:39:24.553665",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "test11",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

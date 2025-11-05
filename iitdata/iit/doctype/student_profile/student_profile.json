@@ -1,0 +1,235 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-26 15:14:26.718529",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "total_enrolled_students",
+  "ug_enrolled",
+  "pg_enrolled",
+  "phd_enrolled",
+  "postdoctoral_enrolled",
+  "total_enrolled_year_1",
+  "total_enrolled_year_2",
+  "total_enrolled_year_3",
+  "total_enrolled_year_4",
+  "coursewise_enrollment_eg_btech_social_sciences",
+  "course_wise_enrollment_bs",
+  "course_wise_enrollment_mt",
+  "course_wise_enrollment_msr",
+  "course_wise_enrollment_phd",
+  "international_students__total_number",
+  "reserved_category_students__sc__st__obc__ews__pwd_numbers",
+  "reserved_category_students_obc_total_number",
+  "reserved_category_students_st_total_number",
+  "reserved_category_students_ews_total_number",
+  "reserved_category_students_pwd_total_number",
+  "reserved_category_students__sc__st__obc__ews__pwd_",
+  "reserved_category_students_st_",
+  "reserved_category_students_obc_",
+  "reserved_category_students_ews_",
+  "reserved_category_students_pwd_",
+  "studentteacher_ratio",
+  "dropout_rate_programwise",
+  "dropout_rate_pg",
+  "dropout_rate_phd",
+  "student_suicide_cases_last_5_years",
+  "student_suicide_cases_coursewise",
+  "student_suicide_cases_pg",
+  "student_suicide_cases_phd"
+ ],
+ "fields": [
+  {
+   "fieldname": "total_enrolled_students",
+   "fieldtype": "Data",
+   "label": "Total Enrolled Students"
+  },
+  {
+   "fieldname": "ug_enrolled",
+   "fieldtype": "Data",
+   "label": "UG Enrolled"
+  },
+  {
+   "fieldname": "pg_enrolled",
+   "fieldtype": "Data",
+   "label": "PG Enrolled"
+  },
+  {
+   "fieldname": "phd_enrolled",
+   "fieldtype": "Data",
+   "label": "PhD Enrolled"
+  },
+  {
+   "fieldname": "postdoctoral_enrolled",
+   "fieldtype": "Data",
+   "label": "Postdoctoral Enrolled"
+  },
+  {
+   "fieldname": "total_enrolled_year_1",
+   "fieldtype": "Data",
+   "label": "Total Enrolled (Year 1)"
+  },
+  {
+   "fieldname": "total_enrolled_year_2",
+   "fieldtype": "Data",
+   "label": "Total Enrolled (Year 2)"
+  },
+  {
+   "fieldname": "total_enrolled_year_3",
+   "fieldtype": "Data",
+   "label": "Total Enrolled (Year 3)"
+  },
+  {
+   "fieldname": "total_enrolled_year_4",
+   "fieldtype": "Data",
+   "label": "Total Enrolled (Year 4)"
+  },
+  {
+   "fieldname": "coursewise_enrollment_eg_btech_social_sciences",
+   "fieldtype": "Data",
+   "label": "Course wise Enrollment (BT)"
+  },
+  {
+   "fieldname": "international_students__total_number",
+   "fieldtype": "Data",
+   "label": "International Students (Total Number)"
+  },
+  {
+   "fieldname": "reserved_category_students__sc__st__obc__ews__pwd_numbers",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students SC (Total Number)"
+  },
+  {
+   "fieldname": "reserved_category_students__sc__st__obc__ews__pwd_",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students SC (%)"
+  },
+  {
+   "fieldname": "studentteacher_ratio",
+   "fieldtype": "Data",
+   "label": "Student Teacher Ratio"
+  },
+  {
+   "fieldname": "dropout_rate_programwise",
+   "fieldtype": "Data",
+   "label": "Dropout Rate (UG)"
+  },
+  {
+   "fieldname": "student_suicide_cases_last_5_years",
+   "fieldtype": "Data",
+   "label": "Student Suicide Cases (Total)"
+  },
+  {
+   "fieldname": "student_suicide_cases_coursewise",
+   "fieldtype": "Data",
+   "label": "Student Suicide Cases (UG)"
+  },
+  {
+   "fieldname": "course_wise_enrollment_bs",
+   "fieldtype": "Data",
+   "label": "Course wise Enrollment (BS)"
+  },
+  {
+   "fieldname": "course_wise_enrollment_mt",
+   "fieldtype": "Data",
+   "label": "Course wise Enrollment (MT)"
+  },
+  {
+   "fieldname": "course_wise_enrollment_msr",
+   "fieldtype": "Data",
+   "label": "Course wise Enrollment (MSR)"
+  },
+  {
+   "fieldname": "course_wise_enrollment_phd",
+   "fieldtype": "Data",
+   "label": "Course wise Enrollment (PhD) "
+  },
+  {
+   "fieldname": "reserved_category_students_obc_total_number",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students OBC (Total Number) "
+  },
+  {
+   "fieldname": "reserved_category_students_st_total_number",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students ST (Total Number)"
+  },
+  {
+   "fieldname": "reserved_category_students_ews_total_number",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students EWS (Total Number)"
+  },
+  {
+   "fieldname": "reserved_category_students_pwd_total_number",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students PwD (Total Number)"
+  },
+  {
+   "fieldname": "reserved_category_students_st_",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students ST (%)"
+  },
+  {
+   "fieldname": "reserved_category_students_obc_",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students OBC (%)"
+  },
+  {
+   "fieldname": "reserved_category_students_ews_",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students EWS (%)"
+  },
+  {
+   "fieldname": "reserved_category_students_pwd_",
+   "fieldtype": "Data",
+   "label": "Reserved Category Students PwD (%)"
+  },
+  {
+   "fieldname": "dropout_rate_pg",
+   "fieldtype": "Data",
+   "label": "Dropout Rate (PG)"
+  },
+  {
+   "fieldname": "dropout_rate_phd",
+   "fieldtype": "Data",
+   "label": "Dropout Rate (PhD)"
+  },
+  {
+   "fieldname": "student_suicide_cases_pg",
+   "fieldtype": "Data",
+   "label": "Student Suicide Cases (PG)"
+  },
+  {
+   "fieldname": "student_suicide_cases_phd",
+   "fieldtype": "Data",
+   "label": "Student Suicide Cases (PhD)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-03 19:35:15.240485",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "Student Profile",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

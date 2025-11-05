@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-26 16:43:20.069924",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "start_date",
+  "expected_completion_date",
+  "actual_completion_date_if_applicable",
+  "phasewise_milestones_eg_foundation_structure_finishing",
+  "total_sanctioned_budget",
+  "source_of_funding_moe_hefa_csr_etc",
+  "physical_progress__completed",
+  "financial_progress__spent",
+  "status_eg_planning_under_construction_completed_delayed",
+  "administrative_approvals_pending"
+ ],
+ "fields": [
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "expected_completion_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Expected Completion Date"
+  },
+  {
+   "fieldname": "actual_completion_date_if_applicable",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Actual Completion Date (if applicable)"
+  },
+  {
+   "fieldname": "phasewise_milestones_eg_foundation_structure_finishing",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Phase-wise milestones (e.g., foundation, structure, finishing)"
+  },
+  {
+   "fieldname": "total_sanctioned_budget",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Total Sanctioned Budget"
+  },
+  {
+   "fieldname": "source_of_funding_moe_hefa_csr_etc",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Source of Funding (MoE, HEFA, CSR, etc.)"
+  },
+  {
+   "fieldname": "physical_progress__completed",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Physical Progress (% completed)"
+  },
+  {
+   "fieldname": "financial_progress__spent",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Financial Progress (% spent)"
+  },
+  {
+   "fieldname": "status_eg_planning_under_construction_completed_delayed",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Status (e.g., Planning, Under Construction, Completed, Delayed)"
+  },
+  {
+   "fieldname": "administrative_approvals_pending",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Administrative approvals pending"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-10-26 16:49:13.839837",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "Infrastructure Projects",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

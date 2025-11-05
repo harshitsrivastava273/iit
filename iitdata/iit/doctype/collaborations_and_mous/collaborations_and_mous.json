@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-26 16:29:42.003595",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "name_of_iit",
+  "domestic_collaborations",
+  "facultypoc_name",
+  "department_concerned",
+  "outcomes_of_collaborations",
+  "international_collaborations",
+  "partner_countries__institutions",
+  "iit_facultypoc_name"
+ ],
+ "fields": [
+  {
+   "fieldname": "name_of_iit",
+   "fieldtype": "Data",
+   "label": "Name of IIT"
+  },
+  {
+   "fieldname": "domestic_collaborations",
+   "fieldtype": "Data",
+   "label": "Domestic Collaborations"
+  },
+  {
+   "fieldname": "facultypoc_name",
+   "fieldtype": "Data",
+   "label": "Faculty/POC Name"
+  },
+  {
+   "fieldname": "department_concerned",
+   "fieldtype": "Data",
+   "label": "Department Concerned"
+  },
+  {
+   "fieldname": "outcomes_of_collaborations",
+   "fieldtype": "Data",
+   "label": "Outcomes of Collaborations"
+  },
+  {
+   "fieldname": "international_collaborations",
+   "fieldtype": "Data",
+   "label": "International Collaborations"
+  },
+  {
+   "fieldname": "partner_countries__institutions",
+   "fieldtype": "Data",
+   "label": "Partner Countries / Institutions"
+  },
+  {
+   "fieldname": "iit_facultypoc_name",
+   "fieldtype": "Data",
+   "label": "IIT Faculty/POC Name"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-26 16:33:32.963970",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "Collaborations and MoUs",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

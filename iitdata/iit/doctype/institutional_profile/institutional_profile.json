@@ -1,0 +1,86 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-26 14:54:35.271353",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "location_city_state",
+  "year_of_establishment",
+  "latest_nirf_ranking",
+  "campus_area_in_acres",
+  "number_of_academic_units",
+  "director_name_and_contact",
+  "official_website",
+  "ntm"
+ ],
+ "fields": [
+  {
+   "fieldname": "location_city_state",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Location (City, State)"
+  },
+  {
+   "fieldname": "year_of_establishment",
+   "fieldtype": "Data",
+   "label": "Year of Establishment"
+  },
+  {
+   "fieldname": "latest_nirf_ranking",
+   "fieldtype": "Data",
+   "label": "Latest NIRF Ranking"
+  },
+  {
+   "fieldname": "campus_area_in_acres",
+   "fieldtype": "Data",
+   "label": "Campus Area (in Acres)"
+  },
+  {
+   "fieldname": "number_of_academic_units",
+   "fieldtype": "Data",
+   "label": "Number of Academic Units"
+  },
+  {
+   "fieldname": "director_name_and_contact",
+   "fieldtype": "Data",
+   "label": "Director's Name and Contact"
+  },
+  {
+   "fieldname": "official_website",
+   "fieldtype": "Data",
+   "label": "Official Website"
+  },
+  {
+   "fieldname": "ntm",
+   "fieldtype": "Button",
+   "label": "ntm"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-04 16:36:25.413633",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "Institutional Profile",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

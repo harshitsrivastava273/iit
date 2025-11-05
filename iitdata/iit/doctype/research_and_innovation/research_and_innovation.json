@@ -1,0 +1,127 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-26 15:42:58.598476",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "patents_filed_national_yearwise",
+  "patents_filed_international_yearwise",
+  "patents_filed_companywise",
+  "patents_granted",
+  "name_of_student_patent",
+  "associated_faculty_patent",
+  "publications__scopus__web_of_science_indexed",
+  "citations_and_hindex",
+  "research_grants_and_funding_last_3_years_sourcewise",
+  "foreign_funding_in_research_grants",
+  "technology_transfers__commercialized_projects",
+  "research_infrastructure",
+  "startups_incubated",
+  "iit_stake_in_startups",
+  "startupentrepreneurshipcsr_events_held"
+ ],
+ "fields": [
+  {
+   "fieldname": "patents_filed_national_yearwise",
+   "fieldtype": "Data",
+   "label": "Patents Filed (National, Year-wise)"
+  },
+  {
+   "fieldname": "patents_filed_international_yearwise",
+   "fieldtype": "Data",
+   "label": "Patents Filed (International, Year-wise)"
+  },
+  {
+   "fieldname": "patents_filed_companywise",
+   "fieldtype": "Data",
+   "label": "Patents Filed (Company-wise)"
+  },
+  {
+   "fieldname": "patents_granted",
+   "fieldtype": "Data",
+   "label": "Patents Granted"
+  },
+  {
+   "fieldname": "name_of_student_patent",
+   "fieldtype": "Data",
+   "label": "Name of Student (Patent)"
+  },
+  {
+   "fieldname": "associated_faculty_patent",
+   "fieldtype": "Data",
+   "label": "Associated Faculty (Patent)"
+  },
+  {
+   "fieldname": "publications__scopus__web_of_science_indexed",
+   "fieldtype": "Data",
+   "label": "Publications - Scopus / Web of Science Indexed"
+  },
+  {
+   "fieldname": "citations_and_hindex",
+   "fieldtype": "Data",
+   "label": "Citations and h-index"
+  },
+  {
+   "fieldname": "research_grants_and_funding_last_3_years_sourcewise",
+   "fieldtype": "Data",
+   "label": "Research Grants and Funding (Last 3 years, Source-wise)"
+  },
+  {
+   "fieldname": "foreign_funding_in_research_grants",
+   "fieldtype": "Data",
+   "label": "Foreign Funding in Research Grants"
+  },
+  {
+   "fieldname": "technology_transfers__commercialized_projects",
+   "fieldtype": "Data",
+   "label": "Technology Transfers / Commercialized Projects"
+  },
+  {
+   "fieldname": "research_infrastructure",
+   "fieldtype": "Data",
+   "label": "Research Infrastructure"
+  },
+  {
+   "fieldname": "startups_incubated",
+   "fieldtype": "Data",
+   "label": "Startups Incubated"
+  },
+  {
+   "fieldname": "iit_stake_in_startups",
+   "fieldtype": "Data",
+   "label": "IIT Stake in Startups"
+  },
+  {
+   "fieldname": "startupentrepreneurshipcsr_events_held",
+   "fieldtype": "Data",
+   "label": "Startup/Entrepreneurship/CSR Events Held"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-26 16:13:52.274102",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "Research and Innovation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

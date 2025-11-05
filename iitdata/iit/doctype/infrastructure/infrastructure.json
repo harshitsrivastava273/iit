@@ -1,0 +1,74 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-26 16:40:35.570304",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "hostel_capacity_and_occupancy",
+  "academic_infrastructure",
+  "digital_infrastructure",
+  "sports_and_recreation_facilities",
+  "health_and_wellness_facilities",
+  "ongoing_infrastructure_projects"
+ ],
+ "fields": [
+  {
+   "fieldname": "hostel_capacity_and_occupancy",
+   "fieldtype": "Data",
+   "label": "Hostel Capacity and Occupancy"
+  },
+  {
+   "fieldname": "academic_infrastructure",
+   "fieldtype": "Data",
+   "label": "Academic Infrastructure"
+  },
+  {
+   "fieldname": "digital_infrastructure",
+   "fieldtype": "Data",
+   "label": "Digital Infrastructure"
+  },
+  {
+   "fieldname": "sports_and_recreation_facilities",
+   "fieldtype": "Data",
+   "label": "Sports and Recreation Facilities"
+  },
+  {
+   "fieldname": "health_and_wellness_facilities",
+   "fieldtype": "Data",
+   "label": "Health and Wellness Facilities"
+  },
+  {
+   "fieldname": "ongoing_infrastructure_projects",
+   "fieldtype": "Table",
+   "label": "Ongoing Infrastructure Projects",
+   "options": "Infrastructure Projects"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-26 16:49:51.682720",
+ "modified_by": "Administrator",
+ "module": "iit",
+ "name": "Infrastructure",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
